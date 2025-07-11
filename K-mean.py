@@ -1,0 +1,18 @@
+'''
+1. Decide Clusters
+2. Select random centroid
+3. Assign Clusters
+4. Move Centroids
+5. Check Finish
+
+'''
+
+class Kmeans:
+    def __init__(self, n_clusters = 2, max_iterations = 100):
+        self.n_clusters = n_clusters
+        self.max_iterations = max_iterations
+        self.centroids= None
+
+
+    def fit_predict(selfself,X):
+        print(X)
